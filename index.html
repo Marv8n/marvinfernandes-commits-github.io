@@ -1,65 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Profile</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Sports Profile</title>
   <style>
-    body {
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
       font-family: Arial, sans-serif;
-      background: #f9f9f9;
-      color: #333;
-      margin: 0;
-      padding: 0;
     }
-    .container {
-      max-width: 700px;
-      margin: 50px auto;
-      background: #fff;
+    body {
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #0074D9, #2ECC40);
+      color: #fff;
       padding: 20px;
-      border-radius: 10px;
-      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
       text-align: center;
     }
-    img {
+    header h1 {
+      font-size: 2em;
+    }
+    nav {
+      background: #111;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #2ECC40;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .profile {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+    .profile img {
       width: 150px;
       height: 150px;
       border-radius: 50%;
       object-fit: cover;
+      border: 3px solid #2ECC40;
     }
-    h1 {
-      margin: 15px 0 5px;
+    .profile-info h2 {
+      color: #0074D9;
+      margin-bottom: 10px;
     }
-    p {
-      margin: 5px 0;
+    .profile-info p {
+      margin-bottom: 5px;
     }
-    .links a {
-      display: inline-block;
-      margin: 10px;
-      padding: 10px 15px;
-      text-decoration: none;
-      color: white;
-      background: #0077b5;
-      border-radius: 5px;
-      transition: 0.3s;
+    .section {
+      margin-top: 30px;
     }
-    .links a:hover {
-      background: #005582;
+    .section h3 {
+      color: #2ECC40;
+      margin-bottom: 15px;
+    }
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+      margin-top: 40px;
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <img src="profile.jpg" alt="My Profile Photo">
-    <h1>Your Name</h1>
-    <p><strong>About Me:</strong> A short description about yourself.</p>
-    <p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
 
-    <div class="links">
-      <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
-      <a href="https://github.com" target="_blank">GitHub</a>
-      <a href="https://twitter.com" target="_blank">Twitter</a>
-    </div>
+  <header>
+    <h1>My Sports Profile</h1>
+    <p>A showcase of my passion for sports</p>
+  </header>
+
+  <nav>
+    <a href="#about">About Me</a>
+    <a href="#sports">Favorite Sports</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    <section id="about" class="profile">
+      <img src="https://via.placeholder.com/150" alt="Profile Picture">
+      <div class="profile-info">
+        <h2>Al Marvin Al Fasil</h2>
+        <p>🏆 Aspiring athlete and sports enthusiast</p>
+        <p>I’m passionate about football, basketball, and running. My dream is to inspire others to stay active and enjoy the beauty of sports.</p>
+      </div>
+    </section>
+
+    <section id="sports" class="section">
+      <h3>⚽ Favorite Sports</h3>
+      <ul>
+        <li>Football</li>
+        <li>Basketball</li>
+        <li>Running</li>
+        <li>Swimming</li>
+      </ul>
+    </section>
+
+    <section id="achievements" class="section">
+      <h3>🏅 Achievements</h3>
+      <ul>
+        <li>Captain of the local football team (2023)</li>
+        <li>Completed a half marathon in under 2 hours (2024)</li>
+        <li>Regional Basketball League semi-finalist</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h3>📩 Contact</h3>
+      <p>Email: <a href="mailto:yourname@example.com">yourname@example.com</a></p>
+      <p>Instagram: <a href="https://instagram.com/" target="_blank">@yoursportsprofile</a></p>
+    </section>
   </div>
+
+  <footer>
+    &copy; 2025 My Sports Profile | Designed with passion for sports
+  </footer>
+
 </body>
 </html>
